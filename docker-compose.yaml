@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"              
+    restart: unless-stopped
+    # Opcional: volumes para desenvolvimento (comente em produção)
+    # volumes:
+    #   - ./frontend:/app
+    #   - /app/node_modules
+
+# (Opcional) Se quiser adicionar backend ou banco no futuro, adicione aqui
