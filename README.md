@@ -2,6 +2,16 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Android WebView app
+
+The React app is packaged in a native Android WebView with Capacitor. To build an installable debug APK, run:
+
+```bash
+./build_android.sh
+```
+
+The script builds the web app, generates the Android launcher icon from `assets/icon.svg`, syncs the Capacitor project, and builds `build/Calculact.apk`. It requires Node.js 20+, Java 17+, and Android SDK Platform 35 plus Build-Tools 35.0.0; set `ANDROID_HOME` or `ANDROID_SDK_ROOT` if the SDK is not in the default location. The native Capacitor project is in `android/`; if it is missing, the script creates it.
+
 ## Available Scripts
 
 In the project directory, you can run:

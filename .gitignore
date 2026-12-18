@@ -10,7 +10,7 @@
 /coverage
 .ex
 .old
-
+icon.svg
 # production
 /build
 /.firebase
