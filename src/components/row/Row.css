@@ -1,0 +1,8 @@
+.row {
+    display: flex;
+    height: auto;
+}
+
+.row * {
+    height: min-content;
+}
